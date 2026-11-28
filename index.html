@@ -1,1 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mikki | Personal website</title>
+  <meta name="description" content="Mikki’s personal website.">
+  <style>
+    /* ---------- Colours and fonts (change these to restyle the page) ---------- */
+    :root {
+      --ink: #14213d;      /* dark navy for text */
+      --paper: #f6f8fb;    /* page background */
+      --pitch: #12704a;    /* football-pitch green */
+      --sun: #ffc857;      /* warm yellow accent */
+      --font: "Avenir Next", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+      font-size: 1.05rem;
+    }
+
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+
+    /* ---------- Header and navigation bar ---------- */
+    header {
+      background: var(--pitch);
+      color: #ffffff;
+      padding: 1rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem 1.5rem;
+    }
+    .brand { font-weight: 800; font-size: 1.3rem; text-decoration: none; }
+    nav { display: flex; gap: 1.25rem; }
+    nav a { text-decoration: none; font-weight: 600; padding: 0.25rem 0; }
+    nav a:hover { text-decoration: underline; text-decoration-color: var(--sun); text-underline-offset: 6px; }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      background: var(--pitch);
+      color: #ffffff;
+      padding: 3rem 1.25rem 4rem;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(4rem, 22vw, 9rem);
+      line-height: 0.95;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+    }
+    .hero p {
+      margin: 1.25rem 0 0;
+      font-size: 1.35rem;
+      max-width: 22ch;
+      border-left: 6px solid var(--sun);
+      padding-left: 1rem;
+    }
+
+    /* ---------- Content sections ---------- */
+    main { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+    section { padding: 3rem 0 0; }
+    section h2 { margin: 0 0 1rem; font-size: 1.8rem; line-height: 1.2; }
+    section p { margin: 0; max-width: 60ch; }
+
+    /* Interests list */
+    .interests { list-style: none; margin: 0; padding: 0; }
+    .interests li {
+      font-size: 1.6rem;
+      font-weight: 700;
+      padding: 0.6rem 0 0.6rem 1rem;
+      border-left: 6px solid var(--pitch);
+      margin-bottom: 0.75rem;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      margin-top: 4rem;
+      background: var(--ink);
+      color: #ffffff;
+      padding: 1.5rem 1.25rem;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER + NAVIGATION BAR -->
+  <header>
+    <a class="brand" href="#top">Mikki</a>
+    <nav aria-label="Main menu">
+      <a href="#about">About</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <div class="hero" id="top">
+    <h1>Mikki</h1>
+    <p>Welcome to my corner of the internet.</p>
+  </div>
+
+  <main>
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <h2>About me</h2>
+      <p>I’m Mikki, from Nigeria. I’m learning how to build websites, and I enjoy music and football.</p>
+    </section>
+
+    <!-- INTERESTS SECTION -->
+    <section id="interests">
+      <h2>Interests</h2>
+      <ul class="interests">
+        <li>Music</li>
+        <li>Football</li>
+        <li>Learning to code</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- LATER: replace the sentence below with your website email, like this:
+           <p>Email me at <a href="mailto:your-email@example.com">your-email@example.com</a></p> -->
+      <p>Contact details are coming soon.</p>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Mikki</p>
+  </footer>
+
+</body>
+</html>
 
